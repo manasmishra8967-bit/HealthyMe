@@ -1,13 +1,25 @@
 {
-  "background_color": "#111111",
-  "dir": "ltr",
-  "display": "standalone",
   "name": "HealthyMe",
-  "orientation": "any",
-  "scope": "/",
   "short_name": "HealthyMe",
+  "description": "Personal workout, calorie, and protein tracker",
   "start_url": "/HealthyMe/",
+  "scope": "/HealthyMe/",
+  "display": "standalone",
+  "orientation": "any",
+  "dir": "ltr",
+  "background_color": "#111111",
   "theme_color": "#111111",
-  "id": "https://manasmishra8967-bit.github.io/HealthyMe/](https://manasmishra8967-bit.github.io/HealthyMe/",
-  "description": "Personal workout, calorie, and protein tracker"
+  "id": "/HealthyMe/",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
