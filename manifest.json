@@ -1,0 +1,13 @@
+{
+  "background_color": "#111111",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "HealthyMe",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "HealthyMe",
+  "start_url": "/HealthyMe/",
+  "theme_color": "#111111",
+  "id": "https://manasmishra8967-bit.github.io/HealthyMe/](https://manasmishra8967-bit.github.io/HealthyMe/",
+  "description": "Personal workout, calorie, and protein tracker"
+}
